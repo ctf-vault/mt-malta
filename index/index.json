@@ -1,4 +1,175 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "MaltaCTF 2025",
+          "path": "competitions/maltactf/2025",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "maltactf-2025-qualification-crypto-001",
+                  "name": "2log",
+                  "path": "competitions/maltactf/2025/rounds/qualification/crypto/001-2log",
+                  "slug": "001-2log"
+                },
+                {
+                  "category": "crypto",
+                  "id": "maltactf-2025-qualification-crypto-002",
+                  "name": "grammar_nazi",
+                  "path": "competitions/maltactf/2025/rounds/qualification/crypto/002-grammar-nazi",
+                  "slug": "002-grammar-nazi"
+                },
+                {
+                  "category": "crypto",
+                  "id": "maltactf-2025-qualification-crypto-003",
+                  "name": "true_random",
+                  "path": "competitions/maltactf/2025/rounds/qualification/crypto/003-true-random",
+                  "slug": "003-true-random"
+                },
+                {
+                  "category": "crypto",
+                  "id": "maltactf-2025-qualification-crypto-004",
+                  "name": "wintertime",
+                  "path": "competitions/maltactf/2025/rounds/qualification/crypto/004-wintertime",
+                  "slug": "004-wintertime"
+                },
+                {
+                  "category": "misc",
+                  "id": "maltactf-2025-qualification-misc-001",
+                  "name": "Hotdog_or_Not",
+                  "path": "competitions/maltactf/2025/rounds/qualification/misc/001-hotdog-or-not",
+                  "slug": "001-hotdog-or-not"
+                },
+                {
+                  "category": "misc",
+                  "id": "maltactf-2025-qualification-misc-002",
+                  "name": "Totally_Normal_Hash",
+                  "path": "competitions/maltactf/2025/rounds/qualification/misc/002-totally-normal-hash",
+                  "slug": "002-totally-normal-hash"
+                },
+                {
+                  "category": "misc",
+                  "id": "maltactf-2025-qualification-misc-003",
+                  "name": "too_loud",
+                  "path": "competitions/maltactf/2025/rounds/qualification/misc/003-too-loud",
+                  "slug": "003-too-loud"
+                },
+                {
+                  "category": "pwn",
+                  "id": "maltactf-2025-qualification-pwn-001",
+                  "name": "Write_Flag_Where",
+                  "path": "competitions/maltactf/2025/rounds/qualification/pwn/001-write-flag-where",
+                  "slug": "001-write-flag-where"
+                },
+                {
+                  "category": "pwn",
+                  "id": "maltactf-2025-qualification-pwn-002",
+                  "name": "login",
+                  "path": "competitions/maltactf/2025/rounds/qualification/pwn/002-login",
+                  "slug": "002-login"
+                },
+                {
+                  "category": "pwn",
+                  "id": "maltactf-2025-qualification-pwn-003",
+                  "name": "secure_dwarf",
+                  "path": "competitions/maltactf/2025/rounds/qualification/pwn/003-secure-dwarf",
+                  "slug": "003-secure-dwarf"
+                },
+                {
+                  "category": "pwn",
+                  "id": "maltactf-2025-qualification-pwn-004",
+                  "name": "ultimate_extensible_firmware_interface",
+                  "path": "competitions/maltactf/2025/rounds/qualification/pwn/004-ultimate-extensible-firmware-interface",
+                  "slug": "004-ultimate-extensible-firmware-interface"
+                },
+                {
+                  "category": "rev",
+                  "id": "maltactf-2025-qualification-rev-001",
+                  "name": "Painting",
+                  "path": "competitions/maltactf/2025/rounds/qualification/rev/001-painting",
+                  "slug": "001-painting"
+                },
+                {
+                  "category": "rev",
+                  "id": "maltactf-2025-qualification-rev-002",
+                  "name": "matryoshka",
+                  "path": "competitions/maltactf/2025/rounds/qualification/rev/002-matryoshka",
+                  "slug": "002-matryoshka"
+                },
+                {
+                  "category": "rev",
+                  "id": "maltactf-2025-qualification-rev-003",
+                  "name": "mvms",
+                  "path": "competitions/maltactf/2025/rounds/qualification/rev/003-mvms",
+                  "slug": "003-mvms"
+                },
+                {
+                  "category": "rev",
+                  "id": "maltactf-2025-qualification-rev-004",
+                  "name": "not_baby_crackme",
+                  "path": "competitions/maltactf/2025/rounds/qualification/rev/004-not-baby-crackme",
+                  "slug": "004-not-baby-crackme"
+                },
+                {
+                  "category": "rev",
+                  "id": "maltactf-2025-qualification-rev-005",
+                  "name": "spirvect",
+                  "path": "competitions/maltactf/2025/rounds/qualification/rev/005-spirvect",
+                  "slug": "005-spirvect"
+                },
+                {
+                  "category": "web",
+                  "id": "maltactf-2025-qualification-web-001",
+                  "name": "AdBlocker",
+                  "path": "competitions/maltactf/2025/rounds/qualification/web/001-adblocker",
+                  "slug": "001-adblocker"
+                },
+                {
+                  "category": "web",
+                  "id": "maltactf-2025-qualification-web-002",
+                  "name": "Amped_Upi",
+                  "path": "competitions/maltactf/2025/rounds/qualification/web/002-amped-upi",
+                  "slug": "002-amped-upi"
+                },
+                {
+                  "category": "web",
+                  "id": "maltactf-2025-qualification-web-003",
+                  "name": "Enterprise_Template_as_a_Service",
+                  "path": "competitions/maltactf/2025/rounds/qualification/web/003-enterprise-template-as-a-service",
+                  "slug": "003-enterprise-template-as-a-service"
+                },
+                {
+                  "category": "web",
+                  "id": "maltactf-2025-qualification-web-004",
+                  "name": "FMC_Starboard",
+                  "path": "competitions/maltactf/2025/rounds/qualification/web/004-fmc-starboard",
+                  "slug": "004-fmc-starboard"
+                },
+                {
+                  "category": "web",
+                  "id": "maltactf-2025-qualification-web-005",
+                  "name": "fancy_text_generator",
+                  "path": "competitions/maltactf/2025/rounds/qualification/web/005-fancy-text-generator",
+                  "slug": "005-fancy-text-generator"
+                }
+              ],
+              "division_id": null,
+              "id": "qualification",
+              "name": "Qualifiers",
+              "path": "competitions/maltactf/2025/rounds/qualification"
+            }
+          ],
+          "year": 2025
+        }
+      ],
+      "id": "maltactf",
+      "name": "MaltaCTF",
+      "path": "competitions/maltactf"
+    }
+  ],
   "schema_version": "1.0"
 }
